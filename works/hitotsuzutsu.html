@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ひとつずつ — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/components.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<header class="site-header"><div class="container">
+  <a class="logo" href="../index.html">［あなたの名前］</a>
+  <nav class="nav" aria-label="メニュー"><a href="../index.html#works">制作物</a><a href="../index.html#about">自己紹介</a><a href="../index.html#contact">連絡先</a></nav>
+</div></header>
+<main id="main">
+
+<div class="container"><p class="crumb"><a href="../index.html#works">制作物</a> ＞ ひとつずつ</p></div>
+<section class="section" style="padding-bottom:var(--space-7)"><div class="container stack-lg">
+  <h1 style="font-size:var(--fs-3xl)">ひとつずつ</h1>
+  <p class="lead">ADHD・適応障害のある方が、迷わず・責められず・ひとつずつ進められるタスク管理アプリ。</p>
+  <dl class="meta"><div><dt>役割</dt><dd>UI/UX設計・Web実装</dd></div><div><dt>使用ツール</dt><dd>Figma / HTML・CSS・JavaScript</dd></div><div><dt>対象</dt><dd>ADHD・適応障害のある方</dd></div><div><dt>公開</dt><dd>GitHub Pages（PWA）</dd></div></dl>
+  <div class="ph"><span>画像：メインビジュアル（16:10）</span></div>
+</div></section>
+
+<section class="section section--tint"><div class="container split" style="align-items:start">
+  <div class="stack"><p class="eyebrow">Background</p><h2>背景と課題</h2></div>
+  <p>［この作品を作ったきっかけと、解決したかった困りごとを書く。例：やることが多いと、どれから手をつけるか決められず、未完了の表示で落ち込んでしまう。］</p>
+</div></section>
+
+<section class="section"><div class="container">
+  <div class="section-head"><p class="eyebrow">Design</p><h2>設計の考え方</h2></div>
+  <ul class="grid grid--2 points"><li><h3>一度に ひとつ</h3><p>ホームで強調するのは「いま やること」1件だけ。視線の行き先を1つに固定する。</p></li><li><h3>責めない</h3><p>未完了を赤で示さない。「3こ おわった」と、できた数から表示する。逃げ道のボタンを常に置く。</p></li><li><h3>目に優しい</h3><p>純白・純黒・高彩度を避け、彩度を落とした色だけで状態を表す。</p></li><li><h3>迷わせない</h3><p>タブは4つに固定。アイコンには必ず文字を添える。</p></li></ul>
+</div></section>
+
+<section class="section section--tint"><div class="container">
+  <div class="section-head"><p class="eyebrow">Screens</p><h2>主な画面</h2><p class="lead">ホーム・集中モード・設定の3画面を載せます。画像に差し替えてください。</p></div>
+  <div class="grid grid--3" style="justify-items:center">
+    <figure class="stack"><div class="ph ph--phone"><span>画面1</span></div><figcaption class="card__text">［画面の説明］</figcaption></figure>
+    <figure class="stack"><div class="ph ph--phone"><span>画面2</span></div><figcaption class="card__text">［画面の説明］</figcaption></figure>
+    <figure class="stack"><div class="ph ph--phone"><span>画面3</span></div><figcaption class="card__text">［画面の説明］</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="section"><div class="container split" style="align-items:start">
+  <div class="stack"><p class="eyebrow">Implementation</p><h2>実装と公開</h2></div>
+  <div class="stack-lg"><ul class="stack"><li class="tag" style="display:block;border-radius:var(--radius-m);padding:var(--space-3) var(--space-4);font-size:var(--fs-sm)">Figmaの変数を、そのままCSSカスタムプロパティに変換</li><li class="tag" style="display:block;border-radius:var(--radius-m);padding:var(--space-3) var(--space-4);font-size:var(--fs-sm)">データはブラウザ内（localStorage）だけに保存</li><li class="tag" style="display:block;border-radius:var(--radius-m);padding:var(--space-3) var(--space-4);font-size:var(--fs-sm)">横幅768px以上（iPad）では2カラムに切り替わる</li></ul><div class="row"><a class="btn btn--primary" href="https://airi8376.github.io/hitotsuzutsu/">公開アプリを開く</a><a class="btn btn--secondary" href="https://github.com/airi8376/hitotsuzutsu">GitHubで見る</a></div></div>
+</div></section>
+
+<section class="section section--tint" style="padding-block:var(--space-7)"><div class="container pager">
+  <a class="btn btn--text" href="../index.html#works">← 制作物一覧へ</a>
+  <a class="btn btn--secondary" href="../index.html#contact">連絡する</a>
+</div></section>
+
+</main>
+<footer class="site-footer"><div class="container">© 2026 ［あなたの名前］</div></footer>
+</body>
+</html>

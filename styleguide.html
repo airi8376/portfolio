@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>部品の見本</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<header class="site-header"><div class="container">
+  <a class="logo" href="index.html">［あなたの名前］</a>
+  <nav class="nav" aria-label="メニュー"><a href="index.html#works">制作物</a><a href="index.html#about">自己紹介</a><a href="index.html#contact">連絡先</a></nav>
+</div></header>
+<main id="main">
+
+<section class="section"><div class="container stack-lg">
+  <p class="eyebrow">Style guide</p><h1>部品の見本</h1>
+  <p class="lead">ボタン・カード・余白の「決まり」を一覧にしたページです。数値は <code>css/tokens.css</code> を書き換えると、ここもサイト全体も一緒に変わります。</p>
+
+  <h2>1. 余白（4pxずつの9段階）</h2>
+  <ul class="stack" id="spaces"></ul>
+  <p class="card__text">使い分け：<b>space-2〜3</b> = 近いもの同士（文字とアイコン）／ <b>space-4〜5</b> = カードの中・段落の間 ／ <b>space-6〜7</b> = 見出しと中身 ／ <b>space-8〜9</b> = セクションの上下</p>
+
+  <h2>2. 文字の大きさ</h2>
+  <div class="stack">
+    <p style="font-size:var(--fs-3xl);font-weight:700;line-height:var(--lh-head)">3xl 大見出し</p>
+    <p style="font-size:var(--fs-2xl);font-weight:700;line-height:var(--lh-head)">2xl ページ見出し</p>
+    <p style="font-size:var(--fs-xl);font-weight:700;line-height:var(--lh-head)">xl セクション見出し</p>
+    <p style="font-size:var(--fs-lg);font-weight:700">lg 小見出し</p>
+    <p>base 本文。日本語は行間を広め（1.8）にすると読みやすくなります。</p>
+    <p style="font-size:var(--fs-sm);color:var(--c-text-sub)">sm 補足の文字</p>
+    <p style="font-size:var(--fs-xs);color:var(--c-text-sub)">xs 注記・タグ</p>
+  </div>
+
+  <h2>3. ボタン（3種類 × 状態）</h2>
+  <div class="stack">
+    <div class="row"><a class="btn btn--primary" href="#">主役（1画面に1つ）</a><a class="btn btn--secondary" href="#">脇役</a><a class="btn btn--text" href="#">文字だけ</a></div>
+    <div class="row"><a class="btn btn--primary" href="#" aria-disabled="true">使えない</a><span class="card__text">← 薄くして、押せなくします</span></div>
+    <p class="card__text">高さは <b>48px以上</b>（指で押しやすい最小の大きさ）。マウスを乗せたとき・キーボードで選んだときの見た目も決めてあります。</p>
+  </div>
+
+  <h2>4. カード・タグ・画像の枠</h2>
+  <div class="grid grid--2" style="align-items:start">
+    <div class="card"><div class="ph"><span>画像（16:10）</span></div><div class="row"><span class="tag">タグ</span><span class="tag">タグ</span></div><p class="card__title">カードのタイトル</p><p class="card__text">説明文は2〜3行。</p></div>
+    <div class="stack"><div class="ph ph--phone"><span>スマホ画面（9:19.5）</span></div><div class="ph ph--square" style="max-width:240px"><span>正方形（1:1）</span></div></div>
+  </div>
+
+  <h2>5. ページ幅</h2>
+  <p>中身の最大幅は <b>1120px</b>、左右の余白はスマホで <b>16px</b>、タブレット以上で <b>32px</b>。セクションの上下は <b>64px → 96px</b>。</p>
+</div></section>
+<script>
+ const names=['1','2','3','4','5','6','7','8','9'];
+ document.getElementById('spaces').innerHTML=names.map(n=>{const v=getComputedStyle(document.documentElement).getPropertyValue('--space-'+n).trim();return `<li class="row"><code style="width:7em">space-${n}</code><code style="width:4em">${v}</code><span style="display:block;height:16px;width:var(--space-${n});background:var(--c-accent)"></span></li>`}).join('');
+</script>
+
+</main>
+<footer class="site-footer"><div class="container">© 2026 ［あなたの名前］</div></footer>
+</body>
+</html>
